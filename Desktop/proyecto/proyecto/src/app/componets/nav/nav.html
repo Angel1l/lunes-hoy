@@ -1,0 +1,27 @@
+<mat-toolbar color="primary">
+<button mat-buton>
+    <mat-icon>menu</mat-icon>
+    </button>
+
+    @for (item of menu2; track $index){
+
+        <button routerLink={{item.link}} mat-button>
+            {{item.nombre}}
+        </button>
+    }
+    
+    <button mat-button [matMenuTriggerFor]="menu">
+        <mat-icon iconPositionEnd>arrow_drop_down</mat-icon>
+        Submenu
+    </button>
+
+    <mat-menu #menu>
+        @for (item of submenu; track $index){
+            <button mat-menu-item>{{item}}</button>
+        }
+    </mat-menu>
+
+    <button mat-reised-button>
+        login
+    </button>
+</mat-toolbar>

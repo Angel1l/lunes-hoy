@@ -1,0 +1,28 @@
+<mat-card>
+    <mat-card-header>
+        <button mat-raised-button color="primary" routerLink="/agregar">Agregar</button>
+    </mat-card-header>
+
+    <mat-card-content>
+        <table mat-table>
+            <ng-container matColumnDef="id">
+                <th mat-header-cell *matHeaderCellDef>ID</th>
+                <td>1</td>
+            </ng-container>
+
+            <ng-container matColumnDef="nombre">
+                <th mat-header-cell *matHeaderCellDef>Nombre</th>
+                <td>1</td>
+            </ng-container>
+
+            <ng-container matColumnDef="Acciones">
+                <th mat-header-cell *matHeaderCellDef>Acciones</th>
+                <td>
+                    <button mat-raised-button (click)="Editar()">Editar</button>
+                    <button mat-raised-button (click)="Eliminar()">Eliminar</button>
+                </td>
+            </ng-container>
+            
+        </table>
+    </mat-card-content>
+</mat-card>

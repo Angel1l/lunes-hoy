@@ -1,0 +1,78 @@
+<h3>Radio button</h3>
+
+<mat-radio-group>
+    <mat-radio-button value="1">
+        Opcion1
+    </mat-radio-button>
+     <mat-radio-button value="2" [checked]="true">
+        Opcion2
+    </mat-radio-button>
+
+</mat-radio-group>
+
+<div class="card">
+<mat-card class="primer_card">
+    <mat-card-content>
+        Primer card
+    </mat-card-content>
+    </mat-card>
+
+    <mat-card apparence="outlined">
+      <mat-card-content>
+        Primer card
+    </mat-card-content>
+</mat-card>
+
+</div>
+
+<button mat-raised-button
+matTooltipHideDelay="10" 
+matTooltip="este es un tooltip"
+>tooltip
+</button>
+
+<mat-checkbox [disabled]="true">
+    Checkbox
+</mat-checkbox>
+
+<mat-checkbox [disabled]="false" [checked]="true">
+    Checkbox
+</mat-checkbox>
+
+<mat-drawer-container>
+    <mat-drawer #drawer position="start" mode="side">
+        <button matButton>
+            Menu
+        </button>
+        <button matButton>
+            Menu
+        </button>
+        <button matButton>
+            Menu
+        </button>
+        <button matButton>
+            Menu
+        </button>
+        <button matButton>
+            Menu
+        </button>
+    </mat-drawer>
+
+    <button type="button" matButton="" (click)="drawer.toggle()">
+        Aparecer
+    </button>
+</mat-drawer-container>
+
+<mat-form-field>
+<mat-label>
+    ingreso de datos
+</mat-label>
+<input matInput placeholder="Hola mano">
+<mat-icon matSuffix> 
+    setntiment_very_satisfaced
+</mat-icon>
+<mat-hint>
+    hint
+</mat-hint>
+
+</mat-form-field>

@@ -1,0 +1,31 @@
+<mat-toolbar>
+    <button mat-icon-button (click)="collapsed.set(!collapsed())">
+      <mat-icon>
+        menu
+      </mat-icon>
+    </button>
+    <span class="espacio"></span>
+          <button mat-icon-button (click)="isDarkMode.set(!isDarkMode())">
+        <mat-icon>
+          <mat-icon>
+            {{isDarkMode()?'dark_mode':'light_mode'}}
+          </mat-icon>
+        </mat-icon>
+      </button>
+</mat-toolbar>
+<mat-sidenav-container>
+  <mat-sidenav opened mode="side" [style.width]="sidenavwidth()">
+    <app-menu [collapsed]="collapsed()">
+
+    </app-menu>
+  </mat-sidenav>
+
+  <mat-sidenav-content class="content">
+    <router-outlet>
+
+</router-outlet>
+  </mat-sidenav-content>
+</mat-sidenav-container>
+
+
+
